@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel - AI Password Analyzer",
+  "description": "An intelligent password strength analyzer powered by Gemini. Checks complexity, length, and character variety to provide detailed security feedback.",
+  "requestFramePermissions": []
+}
